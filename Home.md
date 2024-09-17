@@ -1,6 +1,6 @@
 Welcome to the Swarnabala- wiki!
 Hi Guys!
-This project is about guessing game using python DONE IN VSCODE.
+This project is about guessing game using python done in vscode.
 This is beginner friendly one with a great understanding about loops and conditional statements.
 **Here we use if statements **
 1.To check whether the user wants the game easy or tough,
